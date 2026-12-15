@@ -1,14 +1,51 @@
 {
   "name": "Ruslan Oyun",
-  "shortAboutMe": "Frontend developer with experience in building enterprise and client applications on React. Participated in platform development for the country`s largest bank and worked on a highly loaded application with an audience of 1,000,000 visitors.",
+  "shortAboutMe": "Frontend Team Lead and Senior Frontend Engineer with 6+ years of experience in React and TypeScript across FinTech, E-Commerce, Web3 and B2B. I lead frontend for three marketplace platforms with a combined 1.5M MAU; before that I built products for Sberbank, the country`s largest bank, and an international AI platform with 10M+ monthly users.",
   "experience": "Experience",
   "downloadCV": "Download CV",
   "currentJob": "Current place of work",
   "jobExperience": [
     {
       "value": "a",
+      "company": "MDigital",
+      "title": "Frontend Team Lead at the IT division of MBank. I lead frontend for three marketplace platforms with a combined 1.5M MAU and still spend about half of my time writing code.",
+      "description": [],
+      "simpleText": "",
+      "responsibilities": {
+        "text": "Accomplishments and Responsibilities:",
+        "responsibilitiesArray": [
+          "Led the migration of two legacy PHP platforms to a new stack and design: made the case to stakeholders for a full rewrite over incremental refactoring, set up CI/CD, linters and shared conventions, and built and shipped one platform to production solo;",
+          "Lead a 6-person frontend team, grown from 2: hired 4 engineers, trained the team on Feature-Sliced Design, introduced code review and structured planning, reducing production bugs from ~70 to ~20 per month;",
+          "Drove performance optimization across three platforms: cold navigation time dropped 10–50x (500–600 ms → 10–50 ms) through route prefetching and aggressive page and image caching;",
+          "Built and maintain a Node.js (Express) BFF layer that aggregates backend services for the marketplace frontends; added caching that cut frontend requests by 20%; PostgreSQL, Docker;",
+          "Built advertising infrastructure: ~30 ad placements across 3 platforms, AdFox integration and an insurance WebView, supporting product monetization;",
+          "Architected an internal moderation panel for 4 moderators, moving content management to self-service and cutting developer time spent on moderation tasks by 5x;",
+          "Introduced AI-assisted development (Cursor, Claude Code, Codex) into the team workflow, cutting delivery of large features from 3–4 weeks to 1–2;"
+        ]
+      },
+      "stack": "Stack: React, Next.js, TypeScript, Zustand, Feature-Sliced Design, Node.js, Express, PostgreSQL, Docker, CI/CD, AdFox"
+    },
+    {
+      "value": "b",
+      "company": "Morizo (outstaff for VK)",
+      "title": "Contract project: the FAQ (Help Center) service for the VK ecosystem — a user-facing web application and an admin panel built on VK UI Kit.",
+      "description": [],
+      "simpleText": "",
+      "responsibilities": {
+        "text": "Accomplishments and Responsibilities:",
+        "responsibilitiesArray": [
+          "Designed a 5-level content hierarchy (business units, sections, subsections, categories, articles), enabling content managers to maintain the knowledge base without developer involvement;",
+          "Selected and integrated Lexical as the rich text editor for a greenfield project, customizing it with custom nodes and media embedding to remove manual HTML editing from the publishing flow;",
+          "Implemented role-based access control (RBAC) across 5 roles, enforced at both routing and UI rendering levels;",
+          "Worked closely with VK UI Kit, ensuring full compliance with design guidelines and UI consistency across the VK ecosystem;"
+        ]
+      },
+      "stack": "Stack: React, Lexical, VK UI Kit, RBAC"
+    },
+    {
+      "value": "c",
       "company": "Intent",
-      "title": "I am involved in a project to digitalize document flow in the construction industry. The main goal of the project is to convert paper-based processes into electronic format with legally significant signatures.",
+      "title": "Contract project: digitalization of document flow in the construction industry — converting paper-based processes into electronic format with legally significant signatures.",
       "description": [],
       "simpleText": "",
       "responsibilities": {
@@ -22,7 +59,7 @@
       "stack": "Stack: React, TypeScript, Redux, Redux-toolkit, JavaScript ES6, react-hook-form, CI/CD, Vite, WebSockets, SCSS, Git, Gitlab, AntDesign, CSS3, HTML5"
     },
     {
-      "value": "b",
+      "value": "d",
       "company": "Sber",
       "title": "I was engaged in the development of 2 projects for the country`s largest bank - SBER:",
       "description": [
@@ -46,11 +83,11 @@
       "stack": "Stack: React, TypeScript, Redux, Redux-toolkit, Jest, react-testing-library, JavaScript ES6, react-hook-form, CI/CD, Webpack, WebSockets, SCSS, Git, Gitlab, AntDesign, Styled-components, Storybook, CSS3, HTML5"
     },
     {
-      "value": "c",
+      "value": "e",
       "company": "Analytics Insight",
       "title": "I was engaged in the development of 2 projects",
       "description": [
-        "Developed an international highly loaded artificial intelligence (AI)-based platform for text and image processing and generation. The service has over 10 million monthly users and serves 100,000 thousand visitors daily;",
+        "Developed an international highly loaded artificial intelligence (AI)-based platform for text and image processing and generation. The service has over 10 million monthly users and serves 100,000 visitors daily;",
         "Web3 application for trading this company`s cryptocurrency/tokens in the AI industry;"
       ],
       "responsibilities": {
@@ -67,7 +104,7 @@
           "Conducted code reviews, evaluated tasks, and worked closely with backend developers to integrate RestAPI and with designers to coordinate Figma layouts;"
         ]
       },
-      "stack": "Стек: Next.js, React, TypeScript, Redux, Redux-toolkit, Webpack, Jest, react-testing-library, JavaScript, react-hook-form, CI/CD, CSS3, HTML5, Git, Tailwind CSS, FSD"
+      "stack": "Stack: Next.js, React, TypeScript, Redux, Redux-toolkit, Webpack, Jest, react-testing-library, JavaScript, react-hook-form, CI/CD, CSS3, HTML5, Git, Tailwind CSS, FSD"
     }
   ]
 }
